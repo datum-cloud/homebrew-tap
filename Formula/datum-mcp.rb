@@ -5,20 +5,20 @@
 class DatumMcp < Formula
   desc "MCP server for Datum Cloud - gives AI agents tools to manage your network infrastructure."
   homepage "https://www.datum.net/"
-  version "0.3.5"
+  version "0.3.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.5/datum-mcp_darwin_amd64"
-      sha256 "7773f7677bfa263803f190da51ab9b45df7053a8a63a76555cea24d81a026768"
+      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.6/datum-mcp_darwin_amd64"
+      sha256 "f5ccef976d735f519c4d716785a8b1413943072cc4f84e119a6bc7543afa2fca"
 
       define_method(:install) do
         bin.install "datum-mcp_darwin_amd64" => "datum-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.5/datum-mcp_darwin_arm64"
-      sha256 "05e6d0bb1e069c580cba40546bf839be092943d473999fbdb270017e0ae82a99"
+      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.6/datum-mcp_darwin_arm64"
+      sha256 "51c897e52c69bd78efebc6543181d06f3033dee2e05bef78f34c33985299beb3"
 
       define_method(:install) do
         bin.install "datum-mcp_darwin_arm64" => "datum-mcp"
@@ -28,15 +28,15 @@ class DatumMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.5/datum-mcp_linux_amd64"
-      sha256 "09bc3782cecb2989ae864d6cffb681e1a81ccb3ca7c06b55282af1cf712c000d"
+      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.6/datum-mcp_linux_amd64"
+      sha256 "5ae5bba4cac17f740b5d0bd90911e7a62fabeaf21fe6788279f946e786fc92bc"
       define_method(:install) do
         bin.install "datum-mcp_linux_amd64" => "datum-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.5/datum-mcp_linux_arm64"
-      sha256 "b436ed69d5fb32126d126bd26c946c98f207570db4485f5b17035600c01f13d9"
+      url "https://github.com/datum-cloud/datum-mcp/releases/download/v0.3.6/datum-mcp_linux_arm64"
+      sha256 "9dfc835d38e67890cad3b251769c8c76cbd214d3f0de9843be916010e21e3ac4"
       define_method(:install) do
         bin.install "datum-mcp_linux_arm64" => "datum-mcp"
       end
